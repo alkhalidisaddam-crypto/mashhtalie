@@ -1,0 +1,6 @@
+{
+  "name": "مشتلي - Mashtale",
+  "description": "Premium Agricultural Commerce PWA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
